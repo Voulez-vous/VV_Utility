@@ -29,7 +29,7 @@ namespace VV.Utility
             if (excludedItems != null)
             {
                 List<T> excludedList = list.Except(excludedItems).ToList();
-                return excludedList[rng.Next(list.Count)];
+                return excludedList[rng.Next(excludedList.Count)];
             }
 
             return list[rng.Next(list.Count)];
