@@ -14,13 +14,13 @@ namespace VV.ID
         public VVGuid(Guid aNewGuid)
         {
             guid = aNewGuid;
-            vvidSerialized = guid.ToString("N");
+            vvidSerialized = guid.ToString();
         }
 
         public VVGuid(string aNewGuid) 
         { 
             Guid.TryParse(aNewGuid, out guid);
-            vvidSerialized = guid.ToString("N");
+            vvidSerialized = guid.ToString();
         }
 
         public void Init()
@@ -29,7 +29,7 @@ namespace VV.ID
             if (string.IsNullOrEmpty(vvidSerialized) || vvidSerialized.Equals(Guid.Empty.ToString()))
             {
                 guid = Guid.NewGuid();
-                vvidSerialized = guid.ToString("N");
+                vvidSerialized = guid.ToString();
             }
             else
             {
@@ -45,7 +45,12 @@ namespace VV.ID
         public void Reset()
         {
             guid = Guid.NewGuid();
-            vvidSerialized = guid.ToString("N");
+            vvidSerialized = guid.ToString();
+        }
+
+        public void ReformatSerializedGuid(string format="")
+        {
+            vvidSerialized = guid.ToString(format);
         }
 #endif
 
