@@ -1,0 +1,18 @@
+{
+    "name": "voulezvous.utility.editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:dc6b1cfd2cda163449f404f1bc5a2c27"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
